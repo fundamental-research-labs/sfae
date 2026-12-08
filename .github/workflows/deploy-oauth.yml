@@ -24,7 +24,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - uses: superfly/flyctl-actions/setup-flyctl@master
+      # Pinned to the commit behind tag 1.6 so upstream branch changes cannot alter this job.
+      - uses: superfly/flyctl-actions/setup-flyctl@ed8efb33836e8b2096c7fd3ba1c8afe303ebbff1 # 1.6
 
       - name: Sync runtime secrets
         env:
